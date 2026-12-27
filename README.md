@@ -1,11 +1,11 @@
-# Basak Lab website: two designs to compare
+# Basak Lab website
 
-Draft designs for the Basak Lab at IIT Mandi, for the lab to try and choose from.
+The website of the Basak Lab: collagen and heart research.
 
-- Front page: https://darkoxygen123.github.io/basak-lab-website/
-- Atlas: https://darkoxygen123.github.io/basak-lab-website/atlas/
-- Fibre: https://darkoxygen123.github.io/basak-lab-website/fibre/
+- Site: https://darkoxygen123.github.io/basak-lab-website/
 
-These are drafts. The wording is still to be confirmed by the lab, and search engines are asked not to list the pages.
+This is a preview. The wording is still to be confirmed by the lab, and search engines are asked not to list the pages.
 
-Picture credits and licences are at the foot of every page, under "Image credits".
+Contact: trayambak.basak@gmail.com
+
+Picture credits and licences are at the foot of every page, under "Image credits". Figures from the lab's papers are used under CC BY 4.0, and each one names its paper.
